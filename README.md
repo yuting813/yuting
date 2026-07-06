@@ -14,7 +14,7 @@ Frontend engineer focused on the **React / TypeScript** ecosystem. Previously 6 
 
 > Async state dependency chain management across Firebase Auth, Stripe subscriptions, and TMDB static data.
 
-- Guarded Render Chain: Designed a 5-layer defensive rendering chain (loading → auth → error → subscription → content) eliminating FOUC across all auth and subscription states.
+- Guarded Render Chain: Designed a 5-layer defensive rendering chain (loading → auth → error → subscription → content) to prevent FOUC during auth and subscription state transitions.
 - API Defense Layer: Encapsulated fetch requests with custom `mergeAbortSignals`, aggregating timeout and unmount signals to prevent memory leaks.
 - Dual-Track State Architecture: Decoupled data strategies — Next.js ISR for static data caching, Firestore `onSnapshot` for real-time user state sync.
 
@@ -28,7 +28,7 @@ Frontend engineer focused on the **React / TypeScript** ecosystem. Previously 6 
 > Full-stack MERN platform with role-based access control for students and instructors.
 
 - Dual-Layer Token Interception: Request Interceptor pre-checks JWT expiry with 10s buffer; Response Interceptor catches server-side 401 as fallback.
-- Cross-Tab Logout Sync: Zero-cost tab synchronization via `window.storage` event — no WebSocket dependency.
+- Cross-Tab Logout Sync: Lightweight tab synchronization via `window.storage` event — no WebSocket dependency.
 - DX Modernization: CRA → Vite 6 migration reducing HMR from 30s to 2s.
 
 **Stack:** React 18 · Node.js · Express · MongoDB · JWT · Joi · Vite  
@@ -38,7 +38,7 @@ Frontend engineer focused on the **React / TypeScript** ecosystem. Previously 6 
 
 ### 🍄 Pikmin Collector Hub
 
-> Collection tracker with Guest → Login lossless data migration and defensive Auth lifecycle.
+> Collection tracker with a non-destructive Guest → Login data merge and defensive Auth lifecycle.
 
 - Dual-Track State Architecture: Zustand persist for client-owned state, TanStack Query for server-owned state — each tool managing only what it's designed for.
 - Counter-based Scroll Lock: Resolves iOS Safari scroll bleed across nested modals — counter pattern ensures locks aren't released while any modal remains open.
@@ -79,7 +79,7 @@ Frontend engineer focused on the **React / TypeScript** ecosystem. Previously 6 
 
 > 跨 Firebase Auth、Stripe 訂閱、TMDB 靜態資料三條非同步資料流的狀態協調架構。
 
-- Guarded Render Chain（防禦性渲染鏈）：設計五層守衛（loading → auth → error → subscription → content），消除所有 auth／subscription 狀態下的 FOUC
+- Guarded Render Chain（防禦性渲染鏈）：設計五層守衛（loading → auth → error → subscription → content），防止 auth／subscription 狀態轉換過程中的 FOUC
 - API Defense Layer（請求防禦層）：自訂 `mergeAbortSignals` 聚合 timeout 與 unmount signal，防止 memory leak
 - Dual-Track State Architecture（雙軌狀態架構）：ISR + Firestore `onSnapshot` 雙軌資料流——共用資料走靜態快取，用戶資料走即時推送，兩軌完全解耦
 
@@ -93,7 +93,7 @@ Frontend engineer focused on the **React / TypeScript** ecosystem. Previously 6 
 > 支援學生選課與老師課程管理的全端 MERN 系統，含角色權限控管。
 
 - Dual-Layer Token Interception（雙層驗證攔截）：Request Interceptor 加 10 秒 buffer 預檢；Response Interceptor 兜底 server 端 401
-- Cross-Tab Logout Sync（跨頁籤登出同步）：以 `window.storage` event 實作零成本跨頁籤登出同步，不依賴 WebSocket
+- Cross-Tab Logout Sync（跨頁籤登出同步）：以 `window.storage` event 實作輕量級跨頁籤登出同步，不依賴 WebSocket
 - DX Modernization（開發體驗優化）：CRA 遷移至 Vite 6，HMR 耗時從 30s 降至 2s
 
 **技術棧：** React 18 · Node.js · Express · MongoDB · JWT · Joi · Vite  
@@ -103,7 +103,7 @@ Frontend engineer focused on the **React / TypeScript** ecosystem. Previously 6 
 
 ### 🍄 Pikmin 圖鑑收集網站
 
-> 支援訪客 → 登入無損資料遷移，含防禦性 Auth 生命週期設計的收集追蹤系統。
+> 支援訪客 → 登入的不覆蓋式資料合併，含防禦性 Auth 生命週期設計的收集追蹤系統。
 
 - Dual-Track State Architecture（雙軌狀態架構）：Zustand persist 管 Client-owned 狀態，TanStack Query 管 Server-owned 狀態，每種工具只做它擅長的事
 - Counter-based Scroll Lock（計數器捲動鎖）：計數器模式解決 iOS Safari 多層 Modal 滾動穿透——計數器歸零才真正解鎖，不會因關閉內層 Modal 意外解鎖
