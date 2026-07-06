@@ -36,7 +36,7 @@ Frontend engineer focused on the **React / TypeScript** ecosystem. Previously 6 
 
 ---
 
-### 🍄 Pikmin Collector Hub
+### 🍄 Pikmin Bloom Journey
 
 > Collection tracker with a non-destructive Guest → Login data merge and defensive Auth lifecycle.
 
@@ -67,7 +67,7 @@ Frontend engineer focused on the **React / TypeScript** ecosystem. Previously 6 
 
 ---
 
-# 您好，我是 Tina
+# 你好，我是 Tina 👋
 
 專注於 **React / TypeScript** 生態系的前端工程師。轉職前有 6 年採購管理經驗——採購的核心是在資訊不完整的情況下做出可被檢驗的決策，這套思維直接反映在我的程式設計上。你可以在下面三個專案裡看到這件事的具體樣貌。
 
